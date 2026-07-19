@@ -25,29 +25,21 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
     background: var(--bg); color: var(--text); font-size: 15px; line-height: 1.5; }
-
-  /* HEADER */
   .header { background: var(--fk-blue); color: white; padding: 0; }
   .header-top { display: flex; align-items: center; gap: 12px; padding: 14px 16px 10px; }
   .header-logo { font-size: 11px; font-weight: 700; letter-spacing: 0.5px; 
     border: 1.5px solid rgba(255,255,255,0.6); border-radius: 6px; padding: 5px 8px;
     line-height: 1.3; }
-  .header-logo span { display: block; font-size: 9px; font-weight: 400; 
-    color: rgba(255,255,255,0.7); font-style: italic; }
   .header-title { flex: 1; }
   .header-title h1 { font-size: 16px; font-weight: 700; line-height: 1.2; }
   .header-title p { font-size: 11px; color: rgba(255,255,255,0.8); margin-top: 2px; }
   .header-bar { background: var(--ehs-green); padding: 6px 16px; 
     font-size: 11px; color: rgba(255,255,255,0.9); font-weight: 500; }
-
-  /* CARDS */
   .card { background: var(--white); border-radius: var(--radius); 
     box-shadow: var(--shadow); margin: 12px 12px 0; overflow: hidden; }
   .card-title { background: var(--ehs-green); color: white; padding: 10px 14px;
     font-size: 13px; font-weight: 700; letter-spacing: 0.3px; }
   .card-body { padding: 14px; }
-
-  /* FORM FIELDS */
   .field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .field { display: flex; flex-direction: column; gap: 4px; }
   .field.full { grid-column: 1 / -1; }
@@ -61,8 +53,6 @@
   .field input:focus, .field select:focus, .field textarea:focus {
     outline: none; border-color: var(--fk-blue); }
   .field textarea { resize: vertical; min-height: 80px; }
-
-  /* GENERAL CHECK */
   .gen-checks { display: grid; grid-template-columns: 1fr; gap: 8px; }
   .gen-item { border: 1.5px solid var(--border); border-radius: 8px; padding: 12px; }
   .gen-item-label { font-size: 14px; font-weight: 500; margin-bottom: 10px; }
@@ -76,8 +66,6 @@
     background: var(--ehs-light); border-color: var(--ok); color: var(--ok); }
   .ok-no input[type=radio][value="NO"]:checked + .btn-radio { 
     background: #FCEBEB; border-color: var(--rep); color: var(--rep); }
-
-  /* INVENTORY */
   .inv-item { border-bottom: 1px solid var(--border); padding: 12px 0; }
   .inv-item:last-child { border-bottom: none; padding-bottom: 0; }
   .inv-num { font-size: 12px; color: var(--muted); font-weight: 600; }
@@ -97,26 +85,17 @@
     background: #F1EFE8; border-color: #888; color: #555; }
   .inv-qty { display: flex; gap: 6px; margin-bottom: 8px; }
   .inv-qty .field { flex: 1; }
-  .inv-qty .field label { font-size: 11px; }
   .inv-qty .field input { padding: 7px 10px; font-size: 14px; }
-
-  /* SPILL RESPONSE */
-  .steps-list { counter-reset: steps; }
-  .step { display: flex; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); }
-  .step:last-child { border-bottom: none; }
+  .steps-list .step { display: flex; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+  .steps-list .step:last-child { border-bottom: none; }
   .step-num { width: 26px; height: 26px; border-radius: 50%; background: var(--fk-blue);
     color: white; font-size: 13px; font-weight: 700; display: flex; align-items: center;
     justify-content: center; flex-shrink: 0; margin-top: 1px; }
   .step-text { font-size: 14px; line-height: 1.4; padding-top: 3px; }
-
-  /* SUBMIT */
   .submit-area { margin: 12px; }
   .btn-submit { width: 100%; padding: 16px; border-radius: var(--radius);
     background: var(--ehs-green); color: white; font-size: 17px; font-weight: 700;
-    border: none; cursor: pointer; letter-spacing: 0.3px; transition: background 0.15s; }
-  .btn-submit:active { background: var(--fk-dark); }
-
-  /* SUCCESS */
+    border: none; cursor: pointer; }
   #success { display: none; text-align: center; padding: 40px 24px; }
   #success .icon { font-size: 64px; margin-bottom: 16px; }
   #success h2 { font-size: 22px; font-weight: 700; color: var(--ehs-green); margin-bottom: 8px; }
@@ -124,29 +103,25 @@
   .btn-new { display: inline-block; margin-top: 20px; padding: 13px 28px;
     background: var(--fk-blue); color: white; border-radius: 10px;
     font-size: 15px; font-weight: 600; border: none; cursor: pointer; }
-
   .footer { text-align: center; padding: 16px; font-size: 11px; color: var(--muted); }
   .required { color: var(--rep); }
   .section-divider { height: 12px; }
 </style>
 </head>
 <body>
-
-<div id="form-view">
+  <div id="form-view">
   <div class="header">
     <div class="header-top">
-      <div class="header-logo">FRESENIUS<br>KABI<span>caring for life</span></div>
+      <div class="header-logo">FRESENIUS<br>KABI</div>
       <div class="header-title">
         <h1>Inspección — Spill Kit</h1>
-        <p>E2H&S · Environment, Health, Safety &amp; Sustainability</p>
+        <p>E<sup>2</sup>H&amp;S · Environmental, Energy, Health and Safety</p>
       </div>
     </div>
     <div class="header-bar">Verificación de contenido, condición y disponibilidad · Uso interno</div>
   </div>
 
   <form id="checklist-form" onsubmit="submitForm(event)" novalidate>
-
-    <!-- IDENTIFICACIÓN -->
     <div class="card">
       <div class="card-title">Identificación del Spill Kit</div>
       <div class="card-body">
@@ -192,7 +167,6 @@
       </div>
     </div>
 
-    <!-- VERIFICACIÓN GENERAL -->
     <div class="section-divider"></div>
     <div class="card">
       <div class="card-title">Verificación General</div>
@@ -201,7 +175,6 @@
       </div>
     </div>
 
-    <!-- INVENTARIO -->
     <div class="section-divider"></div>
     <div class="card">
       <div class="card-title">Inventario del Spill Kit</div>
@@ -210,7 +183,6 @@
       </div>
     </div>
 
-    <!-- HALLAZGOS -->
     <div class="section-divider"></div>
     <div class="card">
       <div class="card-title">Hallazgos / Acción Correctiva</div>
@@ -232,12 +204,11 @@
       </div>
     </div>
 
-    <!-- RESPUESTA ANTE DERRAME -->
     <div class="section-divider"></div>
     <div class="card">
       <div class="card-title">Respuesta Básica ante un Derrame</div>
       <div class="card-body steps-list">
-        <div class="step"><div class="step-num">1</div><div class="step-text">Notificar al supervisor y a E2H&amp;S</div></div>
+        <div class="step"><div class="step-num">1</div><div class="step-text">Notificar al supervisor y a E<sup>2</sup>H&amp;S</div></div>
         <div class="step"><div class="step-num">2</div><div class="step-text">Identificar el material derramado</div></div>
         <div class="step"><div class="step-num">3</div><div class="step-text">Revisar la SDS (hoja de seguridad)</div></div>
         <div class="step"><div class="step-num">4</div><div class="step-text">Usar el EPP requerido</div></div>
@@ -253,19 +224,16 @@
     </div>
 
     <div class="footer">
-      Reportar cualquier deficiencia a E2H&amp;S inmediatamente.<br>
-      Referencia interna: SG-01-01-004 · Uso interno
+      Reportar cualquier deficiencia a E<sup>2</sup>H&amp;S inmediatamente. | Referencia interna: paquete de información e inspección de Spill Kit.
     </div>
-
   </form>
 </div>
 
-<!-- SUCCESS STATE -->
 <div id="success">
   <div class="icon">✅</div>
   <h2>Inspección registrada</h2>
   <p>Los datos han sido guardados correctamente.<br>
-  Reporta cualquier deficiencia a E2H&amp;S de inmediato.</p>
+  Reporta cualquier deficiencia a E<sup>2</sup>H&amp;S de inmediato.</p>
   <button class="btn-new" onclick="resetForm()">Nueva inspección</button>
   <div style="margin-top:24px;">
     <button onclick="exportar()" style="background:none;border:1.5px solid var(--fk-blue);
@@ -275,7 +243,6 @@
     </button>
   </div>
 </div>
-
 <script>
 const GEN_ITEMS = [
   "Kit accesible y sin obstrucciones",
@@ -300,7 +267,6 @@ const INV_ITEMS = [
   "Otro material requerido por el área"
 ];
 
-// Build general checks
 const genDiv = document.getElementById('gen-checks');
 GEN_ITEMS.forEach((item, i) => {
   genDiv.innerHTML += `
@@ -319,7 +285,6 @@ GEN_ITEMS.forEach((item, i) => {
   </div>`;
 });
 
-// Build inventory
 const invDiv = document.getElementById('inventory-list');
 INV_ITEMS.forEach((item, i) => {
   invDiv.innerHTML += `
@@ -359,10 +324,10 @@ INV_ITEMS.forEach((item, i) => {
   </div>`;
 });
 
-// Set default dates
 const today = new Date().toISOString().split('T')[0];
 document.getElementById('fecha').value = today;
-const nextMonth = new Date(); nextMonth.setMonth(nextMonth.getMonth()+1);
+const nextMonth = new Date();
+nextMonth.setMonth(nextMonth.getMonth()+1);
 document.getElementById('prox-insp').value = nextMonth.toISOString().split('T')[0];
 
 function uncheckOthers(i, keep) {
@@ -382,8 +347,6 @@ function submitForm(e) {
     alert('Por favor completa los campos requeridos: ID del Spill Kit, Fecha e Inspector.');
     return;
   }
-
-  // Collect data
   lastData = {
     kit_id: kitId,
     fecha,
@@ -410,11 +373,7 @@ function submitForm(e) {
     fecha_limite: document.getElementById('fecha-limite').value,
     timestamp: new Date().toLocaleString('es-PR')
   };
-
-  // Save to localStorage
-  const key = `insp_${Date.now()}`;
-  try { localStorage.setItem(key, JSON.stringify(lastData)); } catch(e) {}
-
+  try { localStorage.setItem(`insp_${Date.now()}`, JSON.stringify(lastData)); } catch(e) {}
   document.getElementById('form-view').style.display = 'none';
   document.getElementById('success').style.display = 'block';
   window.scrollTo(0, 0);
@@ -453,8 +412,7 @@ function exportar() {
   txt += lastData.hallazgos || 'Ninguno\n';
   txt += `\nResponsable: ${lastData.responsable} | Fecha límite: ${lastData.fecha_limite}\n`;
   txt += `\nGenerado: ${lastData.timestamp}\n`;
-  txt += `Referencia: SG-01-01-004 · Uso interno\n`;
-
+  txt += `Referencia: paquete de información e inspección de Spill Kit · Uso interno\n`;
   const blob = new Blob([txt], {type:'text/plain;charset=utf-8'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
